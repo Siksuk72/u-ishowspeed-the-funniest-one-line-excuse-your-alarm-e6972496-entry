@@ -38,3 +38,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Craft note: reread the line and kept the alarm-clock twist intact —
+# the joke lands because the excuse blames the alarm for doing its job too well.
